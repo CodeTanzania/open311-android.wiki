@@ -1,0 +1,1 @@
+crashalytics https://fabric.io/kits/android/crashlytics
