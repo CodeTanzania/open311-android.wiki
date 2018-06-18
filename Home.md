@@ -1,1 +1,1 @@
-Welcome to the open311-android wiki!
+Welcome to the MajiFix wiki!
