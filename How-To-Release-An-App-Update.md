@@ -44,3 +44,9 @@ MAJOR version: when you make incompatible API changes
 ## Upload to Google Play
 
 
+## Verify everything works as expected.
+
+Please look at this Google Form. It lists the things that should be checked on every app update. I recommend printing a copy and having someone check off each thing. The first and third pages are directed towards developers, and the second page is for any non-technical app tester.
+
+[Google Form](https://goo.gl/forms/Zx0u1klpFp0AhYqq1) 
+
